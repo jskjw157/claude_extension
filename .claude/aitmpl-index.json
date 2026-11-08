@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-01T04:18:33.656705",
+  "updated_at": "2026-11-08T04:23:04.936089",
   "source": "https://github.com/davila7/claude-code-templates",
   "method": "git-clone",
   "categories": {
@@ -2772,19 +2772,14 @@
           "size": 2815
         },
         {
-          "name": "personas/persona-it-admin",
-          "file": "personas/persona-it-admin.md",
-          "size": 1930
+          "name": "personas/persona-researcher",
+          "file": "personas/persona-researcher.md",
+          "size": 1876
         },
         {
-          "name": "personas/persona-content-creator",
-          "file": "personas/persona-content-creator.md",
-          "size": 1974
-        },
-        {
-          "name": "personas/persona-team-lead",
-          "file": "personas/persona-team-lead.md",
-          "size": 2014
+          "name": "personas/persona-exec-assistant",
+          "file": "personas/persona-exec-assistant.md",
+          "size": 2166
         },
         {
           "name": "personas/persona-sales-ops",
@@ -2802,16 +2797,6 @@
           "size": 2077
         },
         {
-          "name": "personas/persona-exec-assistant",
-          "file": "personas/persona-exec-assistant.md",
-          "size": 2166
-        },
-        {
-          "name": "personas/persona-researcher",
-          "file": "personas/persona-researcher.md",
-          "size": 1876
-        },
-        {
           "name": "personas/persona-project-manager",
           "file": "personas/persona-project-manager.md",
           "size": 2196
@@ -2822,9 +2807,34 @@
           "size": 2096
         },
         {
-          "name": "recipes/recipe-batch-rename-files",
-          "file": "recipes/recipe-batch-rename-files.md",
-          "size": 1938
+          "name": "personas/persona-team-lead",
+          "file": "personas/persona-team-lead.md",
+          "size": 2014
+        },
+        {
+          "name": "personas/persona-content-creator",
+          "file": "personas/persona-content-creator.md",
+          "size": 1974
+        },
+        {
+          "name": "personas/persona-it-admin",
+          "file": "personas/persona-it-admin.md",
+          "size": 1930
+        },
+        {
+          "name": "recipes/recipe-watch-drive-changes",
+          "file": "recipes/recipe-watch-drive-changes.md",
+          "size": 1992
+        },
+        {
+          "name": "recipes/recipe-reschedule-meeting",
+          "file": "recipes/recipe-reschedule-meeting.md",
+          "size": 2037
+        },
+        {
+          "name": "recipes/recipe-find-free-time",
+          "file": "recipes/recipe-find-free-time.md",
+          "size": 1998
         },
         {
           "name": "recipes/recipe-label-and-archive-emails",
@@ -2837,214 +2847,9 @@
           "size": 1763
         },
         {
-          "name": "recipes/recipe-batch-invite-to-event",
-          "file": "recipes/recipe-batch-invite-to-event.md",
-          "size": 2067
-        },
-        {
-          "name": "recipes/recipe-transfer-file-ownership",
-          "file": "recipes/recipe-transfer-file-ownership.md",
-          "size": 1955
-        },
-        {
-          "name": "recipes/recipe-create-expense-tracker",
-          "file": "recipes/recipe-create-expense-tracker.md",
-          "size": 2230
-        },
-        {
-          "name": "recipes/recipe-share-folder-with-team",
-          "file": "recipes/recipe-share-folder-with-team.md",
-          "size": 2185
-        },
-        {
-          "name": "recipes/recipe-share-doc-and-notify",
-          "file": "recipes/recipe-share-doc-and-notify.md",
-          "size": 2149
-        },
-        {
-          "name": "recipes/recipe-create-feedback-form",
-          "file": "recipes/recipe-create-feedback-form.md",
-          "size": 1878
-        },
-        {
-          "name": "recipes/recipe-block-focus-time",
-          "file": "recipes/recipe-block-focus-time.md",
-          "size": 2053
-        },
-        {
-          "name": "recipes/recipe-bulk-download-folder",
-          "file": "recipes/recipe-bulk-download-folder.md",
-          "size": 1886
-        },
-        {
-          "name": "recipes/recipe-audit-external-sharing",
-          "file": "recipes/recipe-audit-external-sharing.md",
-          "size": 1978
-        },
-        {
-          "name": "recipes/recipe-email-drive-link",
-          "file": "recipes/recipe-email-drive-link.md",
-          "size": 2010
-        },
-        {
-          "name": "recipes/recipe-triage-security-alerts",
-          "file": "recipes/recipe-triage-security-alerts.md",
-          "size": 1825
-        },
-        {
-          "name": "recipes/recipe-create-shared-drive",
-          "file": "recipes/recipe-create-shared-drive.md",
-          "size": 1984
-        },
-        {
-          "name": "recipes/recipe-log-deal-update",
-          "file": "recipes/recipe-log-deal-update.md",
-          "size": 1991
-        },
-        {
-          "name": "recipes/recipe-backup-sheet-as-csv",
-          "file": "recipes/recipe-backup-sheet-as-csv.md",
-          "size": 1897
-        },
-        {
-          "name": "recipes/recipe-create-meet-space",
-          "file": "recipes/recipe-create-meet-space.md",
-          "size": 1805
-        },
-        {
-          "name": "recipes/recipe-create-task-list",
-          "file": "recipes/recipe-create-task-list.md",
-          "size": 2009
-        },
-        {
-          "name": "recipes/recipe-compare-sheet-tabs",
-          "file": "recipes/recipe-compare-sheet-tabs.md",
-          "size": 1802
-        },
-        {
-          "name": "recipes/recipe-create-vacation-responder",
-          "file": "recipes/recipe-create-vacation-responder.md",
-          "size": 2146
-        },
-        {
-          "name": "recipes/recipe-review-meet-participants",
-          "file": "recipes/recipe-review-meet-participants.md",
-          "size": 1963
-        },
-        {
-          "name": "recipes/recipe-find-free-time",
-          "file": "recipes/recipe-find-free-time.md",
-          "size": 1998
-        },
-        {
-          "name": "recipes/recipe-copy-sheet-for-new-month",
-          "file": "recipes/recipe-copy-sheet-for-new-month.md",
-          "size": 2076
-        },
-        {
-          "name": "recipes/recipe-sync-contacts-to-sheet",
-          "file": "recipes/recipe-sync-contacts-to-sheet.md",
-          "size": 2052
-        },
-        {
           "name": "recipes/recipe-send-personalized-emails",
           "file": "recipes/recipe-send-personalized-emails.md",
           "size": 1875
-        },
-        {
-          "name": "recipes/recipe-send-team-announcement",
-          "file": "recipes/recipe-send-team-announcement.md",
-          "size": 1844
-        },
-        {
-          "name": "recipes/recipe-reschedule-meeting",
-          "file": "recipes/recipe-reschedule-meeting.md",
-          "size": 2037
-        },
-        {
-          "name": "recipes/recipe-save-email-attachments",
-          "file": "recipes/recipe-save-email-attachments.md",
-          "size": 2100
-        },
-        {
-          "name": "recipes/recipe-create-events-from-sheet",
-          "file": "recipes/recipe-create-events-from-sheet.md",
-          "size": 1919
-        },
-        {
-          "name": "recipes/recipe-generate-report-from-sheet",
-          "file": "recipes/recipe-generate-report-from-sheet.md",
-          "size": 2188
-        },
-        {
-          "name": "recipes/recipe-watch-drive-changes",
-          "file": "recipes/recipe-watch-drive-changes.md",
-          "size": 1992
-        },
-        {
-          "name": "recipes/recipe-create-gmail-filter",
-          "file": "recipes/recipe-create-gmail-filter.md",
-          "size": 2109
-        },
-        {
-          "name": "recipes/recipe-save-email-to-doc",
-          "file": "recipes/recipe-save-email-to-doc.md",
-          "size": 2069
-        },
-        {
-          "name": "recipes/recipe-post-mortem-setup",
-          "file": "recipes/recipe-post-mortem-setup.md",
-          "size": 2039
-        },
-        {
-          "name": "recipes/recipe-draft-email-from-doc",
-          "file": "recipes/recipe-draft-email-from-doc.md",
-          "size": 1840
-        },
-        {
-          "name": "recipes/recipe-search-and-export-emails",
-          "file": "recipes/recipe-search-and-export-emails.md",
-          "size": 1920
-        },
-        {
-          "name": "recipes/recipe-create-doc-from-template",
-          "file": "recipes/recipe-create-doc-from-template.md",
-          "size": 2081
-        },
-        {
-          "name": "recipes/recipe-plan-weekly-schedule",
-          "file": "recipes/recipe-plan-weekly-schedule.md",
-          "size": 1981
-        },
-        {
-          "name": "recipes/recipe-create-presentation",
-          "file": "recipes/recipe-create-presentation.md",
-          "size": 1871
-        },
-        {
-          "name": "recipes/recipe-deploy-apps-script",
-          "file": "recipes/recipe-deploy-apps-script.md",
-          "size": 2034
-        },
-        {
-          "name": "recipes/recipe-organize-drive-folder",
-          "file": "recipes/recipe-organize-drive-folder.md",
-          "size": 2146
-        },
-        {
-          "name": "recipes/recipe-create-classroom-course",
-          "file": "recipes/recipe-create-classroom-course.md",
-          "size": 1954
-        },
-        {
-          "name": "recipes/recipe-share-event-materials",
-          "file": "recipes/recipe-share-event-materials.md",
-          "size": 1976
-        },
-        {
-          "name": "recipes/recipe-collect-form-responses",
-          "file": "recipes/recipe-collect-form-responses.md",
-          "size": 1761
         },
         {
           "name": "recipes/recipe-find-large-files",
@@ -3052,9 +2857,9 @@
           "size": 1939
         },
         {
-          "name": "recipes/recipe-cancel-and-notify",
-          "file": "recipes/recipe-cancel-and-notify.md",
-          "size": 2025
+          "name": "recipes/recipe-create-task-list",
+          "file": "recipes/recipe-create-task-list.md",
+          "size": 2009
         },
         {
           "name": "recipes/recipe-schedule-recurring-event",
@@ -3062,14 +2867,209 @@
           "size": 1997
         },
         {
-          "name": "recipes/recipe-batch-reply-to-emails",
-          "file": "recipes/recipe-batch-reply-to-emails.md",
-          "size": 2157
+          "name": "recipes/recipe-create-feedback-form",
+          "file": "recipes/recipe-create-feedback-form.md",
+          "size": 1878
+        },
+        {
+          "name": "recipes/recipe-bulk-download-folder",
+          "file": "recipes/recipe-bulk-download-folder.md",
+          "size": 1886
+        },
+        {
+          "name": "recipes/recipe-copy-sheet-for-new-month",
+          "file": "recipes/recipe-copy-sheet-for-new-month.md",
+          "size": 2076
+        },
+        {
+          "name": "recipes/recipe-create-gmail-filter",
+          "file": "recipes/recipe-create-gmail-filter.md",
+          "size": 2109
         },
         {
           "name": "recipes/recipe-forward-labeled-emails",
           "file": "recipes/recipe-forward-labeled-emails.md",
           "size": 1977
+        },
+        {
+          "name": "recipes/recipe-review-meet-participants",
+          "file": "recipes/recipe-review-meet-participants.md",
+          "size": 1963
+        },
+        {
+          "name": "recipes/recipe-create-classroom-course",
+          "file": "recipes/recipe-create-classroom-course.md",
+          "size": 1954
+        },
+        {
+          "name": "recipes/recipe-search-and-export-emails",
+          "file": "recipes/recipe-search-and-export-emails.md",
+          "size": 1920
+        },
+        {
+          "name": "recipes/recipe-plan-weekly-schedule",
+          "file": "recipes/recipe-plan-weekly-schedule.md",
+          "size": 1981
+        },
+        {
+          "name": "recipes/recipe-save-email-attachments",
+          "file": "recipes/recipe-save-email-attachments.md",
+          "size": 2100
+        },
+        {
+          "name": "recipes/recipe-sync-contacts-to-sheet",
+          "file": "recipes/recipe-sync-contacts-to-sheet.md",
+          "size": 2052
+        },
+        {
+          "name": "recipes/recipe-share-folder-with-team",
+          "file": "recipes/recipe-share-folder-with-team.md",
+          "size": 2185
+        },
+        {
+          "name": "recipes/recipe-create-presentation",
+          "file": "recipes/recipe-create-presentation.md",
+          "size": 1871
+        },
+        {
+          "name": "recipes/recipe-create-events-from-sheet",
+          "file": "recipes/recipe-create-events-from-sheet.md",
+          "size": 1919
+        },
+        {
+          "name": "recipes/recipe-create-shared-drive",
+          "file": "recipes/recipe-create-shared-drive.md",
+          "size": 1984
+        },
+        {
+          "name": "recipes/recipe-triage-security-alerts",
+          "file": "recipes/recipe-triage-security-alerts.md",
+          "size": 1825
+        },
+        {
+          "name": "recipes/recipe-block-focus-time",
+          "file": "recipes/recipe-block-focus-time.md",
+          "size": 2053
+        },
+        {
+          "name": "recipes/recipe-batch-rename-files",
+          "file": "recipes/recipe-batch-rename-files.md",
+          "size": 1938
+        },
+        {
+          "name": "recipes/recipe-email-drive-link",
+          "file": "recipes/recipe-email-drive-link.md",
+          "size": 2010
+        },
+        {
+          "name": "recipes/recipe-compare-sheet-tabs",
+          "file": "recipes/recipe-compare-sheet-tabs.md",
+          "size": 1802
+        },
+        {
+          "name": "recipes/recipe-batch-invite-to-event",
+          "file": "recipes/recipe-batch-invite-to-event.md",
+          "size": 2067
+        },
+        {
+          "name": "recipes/recipe-generate-report-from-sheet",
+          "file": "recipes/recipe-generate-report-from-sheet.md",
+          "size": 2188
+        },
+        {
+          "name": "recipes/recipe-audit-external-sharing",
+          "file": "recipes/recipe-audit-external-sharing.md",
+          "size": 1978
+        },
+        {
+          "name": "recipes/recipe-create-meet-space",
+          "file": "recipes/recipe-create-meet-space.md",
+          "size": 1805
+        },
+        {
+          "name": "recipes/recipe-deploy-apps-script",
+          "file": "recipes/recipe-deploy-apps-script.md",
+          "size": 2034
+        },
+        {
+          "name": "recipes/recipe-share-event-materials",
+          "file": "recipes/recipe-share-event-materials.md",
+          "size": 1976
+        },
+        {
+          "name": "recipes/recipe-send-team-announcement",
+          "file": "recipes/recipe-send-team-announcement.md",
+          "size": 1844
+        },
+        {
+          "name": "recipes/recipe-create-expense-tracker",
+          "file": "recipes/recipe-create-expense-tracker.md",
+          "size": 2230
+        },
+        {
+          "name": "recipes/recipe-backup-sheet-as-csv",
+          "file": "recipes/recipe-backup-sheet-as-csv.md",
+          "size": 1897
+        },
+        {
+          "name": "recipes/recipe-post-mortem-setup",
+          "file": "recipes/recipe-post-mortem-setup.md",
+          "size": 2039
+        },
+        {
+          "name": "recipes/recipe-transfer-file-ownership",
+          "file": "recipes/recipe-transfer-file-ownership.md",
+          "size": 1955
+        },
+        {
+          "name": "recipes/recipe-organize-drive-folder",
+          "file": "recipes/recipe-organize-drive-folder.md",
+          "size": 2146
+        },
+        {
+          "name": "recipes/recipe-draft-email-from-doc",
+          "file": "recipes/recipe-draft-email-from-doc.md",
+          "size": 1840
+        },
+        {
+          "name": "recipes/recipe-save-email-to-doc",
+          "file": "recipes/recipe-save-email-to-doc.md",
+          "size": 2069
+        },
+        {
+          "name": "recipes/recipe-collect-form-responses",
+          "file": "recipes/recipe-collect-form-responses.md",
+          "size": 1761
+        },
+        {
+          "name": "recipes/recipe-create-doc-from-template",
+          "file": "recipes/recipe-create-doc-from-template.md",
+          "size": 2081
+        },
+        {
+          "name": "recipes/recipe-batch-reply-to-emails",
+          "file": "recipes/recipe-batch-reply-to-emails.md",
+          "size": 2157
+        },
+        {
+          "name": "recipes/recipe-log-deal-update",
+          "file": "recipes/recipe-log-deal-update.md",
+          "size": 1991
+        },
+        {
+          "name": "recipes/recipe-cancel-and-notify",
+          "file": "recipes/recipe-cancel-and-notify.md",
+          "size": 2025
+        },
+        {
+          "name": "recipes/recipe-share-doc-and-notify",
+          "file": "recipes/recipe-share-doc-and-notify.md",
+          "size": 2149
+        },
+        {
+          "name": "recipes/recipe-create-vacation-responder",
+          "file": "recipes/recipe-create-vacation-responder.md",
+          "size": 2146
         }
       ],
       "marketing": [
@@ -4254,7 +4254,7 @@
         {
           "name": "tdd-gate",
           "file": "tdd-gate.json",
-          "size": 1376
+          "size": 1818
         }
       ],
       "security": [
@@ -4317,7 +4317,12 @@
         {
           "name": "elevenlabs",
           "file": "elevenlabs.json",
-          "size": 485
+          "size": 492
+        },
+        {
+          "name": "sync-labs",
+          "file": "sync-labs.json",
+          "size": 496
         }
       ],
       "browser_automation": [
@@ -4329,22 +4334,22 @@
         {
           "name": "browsermcp",
           "file": "browsermcp.json",
-          "size": 271
+          "size": 270
         },
         {
           "name": "mcp-server-browserbase",
           "file": "mcp-server-browserbase.json",
-          "size": 510
+          "size": 516
         },
         {
           "name": "mcp-server-playwright",
           "file": "mcp-server-playwright.json",
-          "size": 274
+          "size": 280
         },
         {
           "name": "playwright-mcp-server",
           "file": "playwright-mcp-server.json",
-          "size": 450
+          "size": 457
         },
         {
           "name": "playwright-mcp",
@@ -4356,22 +4361,22 @@
         {
           "name": "dbhub",
           "file": "dbhub.json",
-          "size": 364
+          "size": 363
         },
         {
           "name": "mongodb-official",
           "file": "mongodb-official.json",
-          "size": 394
+          "size": 393
         },
         {
           "name": "mysql-integration",
           "file": "mysql-integration.json",
-          "size": 348
+          "size": 354
         },
         {
           "name": "neon",
           "file": "neon.json",
-          "size": 222
+          "size": 229
         },
         {
           "name": "postgresql-documentation",
@@ -4381,12 +4386,12 @@
         {
           "name": "postgresql-integration",
           "file": "postgresql-integration.json",
-          "size": 389
+          "size": 395
         },
         {
           "name": "redis",
           "file": "redis.json",
-          "size": 407
+          "size": 406
         },
         {
           "name": "supabase",
@@ -4398,46 +4403,51 @@
         {
           "name": "deepgraph-nextjs",
           "file": "deepgraph-nextjs.json",
-          "size": 342
+          "size": 341
         },
         {
           "name": "deepgraph-react",
           "file": "deepgraph-react.json",
-          "size": 319
+          "size": 318
         },
         {
           "name": "deepgraph-typescript",
           "file": "deepgraph-typescript.json",
-          "size": 330
+          "size": 329
         },
         {
           "name": "deepgraph-vue",
           "file": "deepgraph-vue.json",
-          "size": 314
+          "size": 313
         }
       ],
       "deepresearch": [
         {
           "name": "mcp-server-nia",
           "file": "mcp-server-nia.json",
-          "size": 357
+          "size": 364
         }
       ],
       "devtools": [
         {
           "name": "5dive-mcp",
           "file": "5dive-mcp.json",
-          "size": 251
+          "size": 257
         },
         {
           "name": "agentplat-docs",
           "file": "agentplat-docs.json",
-          "size": 297
+          "size": 303
+        },
+        {
+          "name": "aitmpl-docs",
+          "file": "aitmpl-docs.json",
+          "size": 510
         },
         {
           "name": "android-mcp",
           "file": "android-mcp.json",
-          "size": 271
+          "size": 277
         },
         {
           "name": "azure-kubernetes-service",
@@ -4457,17 +4467,17 @@
         {
           "name": "circleci",
           "file": "circleci.json",
-          "size": 445
+          "size": 452
         },
         {
           "name": "codacy",
           "file": "codacy.json",
-          "size": 317
+          "size": 323
         },
         {
           "name": "context7",
           "file": "context7.json",
-          "size": 422
+          "size": 421
         },
         {
           "name": "devplan-mcp",
@@ -4477,12 +4487,17 @@
         {
           "name": "dynatrace",
           "file": "dynatrace.json",
-          "size": 353
+          "size": 352
         },
         {
           "name": "elasticsearch",
           "file": "elasticsearch.json",
           "size": 528
+        },
+        {
+          "name": "empiriolabs",
+          "file": "empiriolabs.json",
+          "size": 413
         },
         {
           "name": "figma-dev-mode",
@@ -4492,12 +4507,12 @@
         {
           "name": "firecrawl",
           "file": "firecrawl.json",
-          "size": 323
+          "size": 330
         },
         {
           "name": "firefly-mcp",
           "file": "firefly-mcp.json",
-          "size": 428
+          "size": 434
         },
         {
           "name": "github-official",
@@ -4522,7 +4537,7 @@
         {
           "name": "ios-simulator-mcp",
           "file": "ios-simulator-mcp.json",
-          "size": 291
+          "size": 297
         },
         {
           "name": "jfrog",
@@ -4532,12 +4547,12 @@
         {
           "name": "jina-ai",
           "file": "jina-ai.json",
-          "size": 348
+          "size": 355
         },
         {
           "name": "jupyter",
           "file": "jupyter.json",
-          "size": 399
+          "size": 398
         },
         {
           "name": "just-mcp",
@@ -4547,7 +4562,7 @@
         {
           "name": "launchdarkly",
           "file": "launchdarkly.json",
-          "size": 508
+          "size": 514
         },
         {
           "name": "leetcode",
@@ -4557,7 +4572,7 @@
         {
           "name": "logfire",
           "file": "logfire.json",
-          "size": 228
+          "size": 227
         },
         {
           "name": "markitdown",
@@ -4567,37 +4582,47 @@
         {
           "name": "mcp-server-atlassian-bitbucket",
           "file": "mcp-server-atlassian-bitbucket.json",
-          "size": 396
+          "size": 402
         },
         {
           "name": "mcp-server-trello",
           "file": "mcp-server-trello.json",
-          "size": 221
+          "size": 227
         },
         {
           "name": "mermaid",
           "file": "mermaid.json",
-          "size": 263
+          "size": 269
         },
         {
           "name": "microsoft-clarity",
           "file": "microsoft-clarity.json",
-          "size": 209
+          "size": 215
         },
         {
           "name": "microsoft-dev-box",
           "file": "microsoft-dev-box.json",
-          "size": 288
+          "size": 295
+        },
+        {
+          "name": "mintlify-admin",
+          "file": "mintlify-admin.json",
+          "size": 998
         },
         {
           "name": "mongodb",
           "file": "mongodb.json",
-          "size": 351
+          "size": 350
+        },
+        {
+          "name": "myog-checker",
+          "file": "myog-checker.json",
+          "size": 655
         },
         {
           "name": "nable",
           "file": "nable.json",
-          "size": 559
+          "size": 565
         },
         {
           "name": "nika",
@@ -4607,7 +4632,7 @@
         {
           "name": "orcareplay",
           "file": "orcareplay.json",
-          "size": 426
+          "size": 432
         },
         {
           "name": "postman",
@@ -4617,12 +4642,12 @@
         {
           "name": "pulumi",
           "file": "pulumi.json",
-          "size": 387
+          "size": 386
         },
         {
           "name": "railway",
           "file": "railway.json",
-          "size": 317
+          "size": 324
         },
         {
           "name": "sentry-local",
@@ -4638,6 +4663,11 @@
           "name": "serena",
           "file": "serena.json",
           "size": 286
+        },
+        {
+          "name": "solidping",
+          "file": "solidping.json",
+          "size": 474
         },
         {
           "name": "stripe",
@@ -4662,31 +4692,31 @@
         {
           "name": "trace-mcp",
           "file": "trace-mcp.json",
-          "size": 387
+          "size": 388
         },
         {
           "name": "webflow",
           "file": "webflow.json",
-          "size": 181
+          "size": 188
         },
         {
           "name": "zai-mcp-server",
           "file": "zai-mcp-server.json",
-          "size": 548
+          "size": 554
         }
       ],
       "filesystem": [
         {
           "name": "filesystem-access",
           "file": "filesystem-access.json",
-          "size": 323
+          "size": 329
         }
       ],
       "integration": [
         {
           "name": "alpaca-trading",
           "file": "alpaca-trading.json",
-          "size": 431
+          "size": 437
         },
         {
           "name": "alphai",
@@ -4701,34 +4731,49 @@
         {
           "name": "github-integration",
           "file": "github-integration.json",
-          "size": 363
+          "size": 372
         },
         {
           "name": "livetennisapi",
           "file": "livetennisapi.json",
-          "size": 533
+          "size": 539
         },
         {
           "name": "memex-mcp",
           "file": "memex-mcp.json",
-          "size": 602
+          "size": 608
         },
         {
           "name": "memory-integration",
           "file": "memory-integration.json",
-          "size": 286
+          "size": 292
         },
         {
           "name": "n8n-mcp",
           "file": "n8n-mcp.json",
-          "size": 321
+          "size": 329
         }
       ],
       "marketing": [
         {
+          "name": "asobeast",
+          "file": "asobeast.json",
+          "size": 990
+        },
+        {
+          "name": "bulkpublish",
+          "file": "bulkpublish.json",
+          "size": 481
+        },
+        {
           "name": "curviate",
           "file": "curviate.json",
-          "size": 454
+          "size": 460
+        },
+        {
+          "name": "datacircle",
+          "file": "datacircle.json",
+          "size": 283
         },
         {
           "name": "facebook-ads-mcp-server",
@@ -4741,55 +4786,90 @@
           "size": 329
         },
         {
+          "name": "google-search-console-crakseo",
+          "file": "google-search-console-crakseo.json",
+          "size": 501
+        },
+        {
           "name": "heyreagent",
           "file": "heyreagent.json",
           "size": 408
         },
         {
+          "name": "linkbunny",
+          "file": "linkbunny.json",
+          "size": 387
+        },
+        {
+          "name": "pageree",
+          "file": "pageree.json",
+          "size": 452
+        },
+        {
           "name": "posthell",
           "file": "posthell.json",
           "size": 556
+        },
+        {
+          "name": "seo-aeo-geo",
+          "file": "seo-aeo-geo.json",
+          "size": 518
+        },
+        {
+          "name": "seo-mcp-crakseo",
+          "file": "seo-mcp-crakseo.json",
+          "size": 582
         }
       ],
       "productivity": [
         {
+          "name": "anon-li",
+          "file": "anon-li.json",
+          "size": 404
+        },
+        {
           "name": "google-workspace",
           "file": "google-workspace.json",
-          "size": 403
+          "size": 409
         },
         {
           "name": "humanpen",
           "file": "humanpen.json",
-          "size": 390
+          "size": 396
         },
         {
           "name": "local-mcp",
           "file": "local-mcp.json",
-          "size": 494
+          "size": 495
         },
         {
           "name": "monday",
           "file": "monday.json",
-          "size": 490
+          "size": 496
         },
         {
           "name": "notion",
           "file": "notion.json",
-          "size": 244
+          "size": 250
+        },
+        {
+          "name": "reasonbook",
+          "file": "reasonbook.json",
+          "size": 390
         }
       ],
       "research": [
         {
           "name": "arxiv-mcp-server",
           "file": "arxiv-mcp-server.json",
-          "size": 301
+          "size": 307
         }
       ],
       "web": [
         {
           "name": "searxng",
           "file": "searxng.json",
-          "size": 344
+          "size": 351
         },
         {
           "name": "tinyfish",
@@ -4799,7 +4879,7 @@
         {
           "name": "web-fetch",
           "file": "web-fetch.json",
-          "size": 287
+          "size": 273
         },
         {
           "name": "web-reader",
@@ -4821,7 +4901,7 @@
         {
           "name": "apify",
           "file": "apify.json",
-          "size": 341
+          "size": 348
         },
         {
           "name": "brightdata",
@@ -4831,7 +4911,7 @@
         {
           "name": "browseract",
           "file": "browseract.json",
-          "size": 367
+          "size": 373
         },
         {
           "name": "datalikers",
@@ -4851,12 +4931,12 @@
         {
           "name": "hikerapi",
           "file": "hikerapi.json",
-          "size": 488
+          "size": 494
         },
         {
           "name": "lamatok",
           "file": "lamatok.json",
-          "size": 484
+          "size": 490
         },
         {
           "name": "looot",
@@ -4871,7 +4951,7 @@
         {
           "name": "scavio",
           "file": "scavio.json",
-          "size": 446
+          "size": 453
         },
         {
           "name": "sicex",
@@ -5858,6 +5938,11 @@
           "size": 9359
         },
         {
+          "name": "healthcare-job-search",
+          "file": "healthcare-job-search/SKILL.md",
+          "size": 2805
+        },
+        {
           "name": "interview-prep-generator",
           "file": "interview-prep-generator/SKILL.md",
           "size": 12192
@@ -6013,6 +6098,11 @@
           "name": "game-development",
           "file": "game-development/SKILL.md",
           "size": 4682
+        },
+        {
+          "name": "illos-library/source",
+          "file": "illos-library/source.json",
+          "size": 173
         },
         {
           "name": "imagegen",
@@ -6490,7 +6580,7 @@
         {
           "name": "code-reviewer",
           "file": "code-reviewer/SKILL.md",
-          "size": 4396
+          "size": 10444
         },
         {
           "name": "codex",
@@ -7255,7 +7345,7 @@
         {
           "name": "systematic-debugging",
           "file": "systematic-debugging/SKILL.md",
-          "size": 9884
+          "size": 9553
         },
         {
           "name": "task-execution-engine",
@@ -7290,7 +7380,7 @@
         {
           "name": "test-driven-development",
           "file": "test-driven-development/SKILL.md",
-          "size": 9867
+          "size": 11033
         },
         {
           "name": "test-fixing",
@@ -7671,9 +7761,34 @@
       ],
       "git": [
         {
+          "name": "babysit-pr/source",
+          "file": "babysit-pr/source.json",
+          "size": 216
+        },
+        {
           "name": "commit-smart",
           "file": "commit-smart/SKILL.md",
           "size": 3284
+        },
+        {
+          "name": "council/source",
+          "file": "council/source.json",
+          "size": 162
+        },
+        {
+          "name": "file-pr/source",
+          "file": "file-pr/source.json",
+          "size": 213
+        },
+        {
+          "name": "full-send/source",
+          "file": "full-send/source.json",
+          "size": 245
+        },
+        {
+          "name": "full-stop/source",
+          "file": "full-stop/source.json",
+          "size": 205
         },
         {
           "name": "git-context-controller",
@@ -7681,9 +7796,29 @@
           "size": 6634
         },
         {
+          "name": "leaving-pr-comments/source",
+          "file": "leaving-pr-comments/source.json",
+          "size": 174
+        },
+        {
+          "name": "modernize/source",
+          "file": "modernize/source.json",
+          "size": 215
+        },
+        {
+          "name": "sol-loop/source",
+          "file": "sol-loop/source.json",
+          "size": 163
+        },
+        {
           "name": "star-history-chart",
           "file": "star-history-chart/SKILL.md",
           "size": 4391
+        },
+        {
+          "name": "takeover/source",
+          "file": "takeover/source.json",
+          "size": 276
         },
         {
           "name": "worktree-cleaner",
@@ -7703,14 +7838,14 @@
           "size": 6679
         },
         {
-          "name": "references/common-error",
-          "file": "references/common-error.md",
-          "size": 3754
-        },
-        {
           "name": "references/addon-structure",
           "file": "references/addon-structure.md",
           "size": 4628
+        },
+        {
+          "name": "references/common-error",
+          "file": "references/common-error.md",
+          "size": 3754
         }
       ],
       "marketing": [
@@ -7835,6 +7970,11 @@
           "size": 90080
         },
         {
+          "name": "chisle",
+          "file": "chisle/SKILL.md",
+          "size": 4008
+        },
+        {
           "name": "claude-code-sessions",
           "file": "claude-code-sessions/SKILL.md",
           "size": 3167
@@ -7910,9 +8050,24 @@
           "size": 6414
         },
         {
+          "name": "five-whys",
+          "file": "five-whys/SKILL.md",
+          "size": 3583
+        },
+        {
+          "name": "forget/source",
+          "file": "forget/source.json",
+          "size": 263
+        },
+        {
           "name": "game-changing-features",
           "file": "game-changing-features/SKILL.md",
           "size": 7905
+        },
+        {
+          "name": "handoff/source",
+          "file": "handoff/source.json",
+          "size": 264
         },
         {
           "name": "humanizer",
@@ -7930,6 +8085,11 @@
           "size": 17510
         },
         {
+          "name": "lesson/source",
+          "file": "lesson/source.json",
+          "size": 244
+        },
+        {
           "name": "linear",
           "file": "linear/SKILL.md",
           "size": 4952
@@ -7943,6 +8103,11 @@
           "name": "meeting-insights-analyzer",
           "file": "meeting-insights-analyzer/SKILL.md",
           "size": 10177
+        },
+        {
+          "name": "memory-discipline/source",
+          "file": "memory-discipline/source.json",
+          "size": 255
         },
         {
           "name": "naming-analyzer",
@@ -8010,14 +8175,34 @@
           "size": 6641
         },
         {
+          "name": "pre-mortem",
+          "file": "pre-mortem/SKILL.md",
+          "size": 3528
+        },
+        {
           "name": "raffle-winner-picker",
           "file": "raffle-winner-picker/SKILL.md",
           "size": 3796
         },
         {
+          "name": "recall/source",
+          "file": "recall/source.json",
+          "size": 263
+        },
+        {
+          "name": "recap/source",
+          "file": "recap/source.json",
+          "size": 262
+        },
+        {
           "name": "reducing-entropy",
           "file": "reducing-entropy/SKILL.md",
           "size": 2557
+        },
+        {
+          "name": "remember/source",
+          "file": "remember/source.json",
+          "size": 265
         },
         {
           "name": "requirements-clarity",
@@ -8028,6 +8213,11 @@
           "name": "rex-claude",
           "file": "rex-claude/SKILL.md",
           "size": 8491
+        },
+        {
+          "name": "session-history/source",
+          "file": "session-history/source.json",
+          "size": 272
         },
         {
           "name": "ship-learn-next",
@@ -8053,6 +8243,16 @@
           "name": "think-tank",
           "file": "think-tank/SKILL.md",
           "size": 12030
+        },
+        {
+          "name": "thinking-method-selector",
+          "file": "thinking-method-selector/SKILL.md",
+          "size": 7350
+        },
+        {
+          "name": "tradeoff-analysis",
+          "file": "tradeoff-analysis/SKILL.md",
+          "size": 3658
         },
         {
           "name": "writing-plans",
@@ -8851,6 +9051,11 @@
           "size": 14036
         },
         {
+          "name": "cloudflare-security-audit/source",
+          "file": "cloudflare-security-audit/source.json",
+          "size": 753
+        },
+        {
           "name": "cra-vulnerability-obligations",
           "file": "cra-vulnerability-obligations/SKILL.md",
           "size": 18079
@@ -9149,6 +9354,11 @@
       ],
       "video": [
         {
+          "name": "ffmpeg-skill/source",
+          "file": "ffmpeg-skill/source.json",
+          "size": 404
+        },
+        {
           "name": "manim",
           "file": "manim/SKILL.md",
           "size": 4755
@@ -9189,6 +9399,26 @@
           "name": "design-mirror",
           "file": "design-mirror/SKILL.md",
           "size": 8278
+        },
+        {
+          "name": "gaffa-authoring/source",
+          "file": "gaffa-authoring/source.json",
+          "size": 177
+        },
+        {
+          "name": "gaffa-debug/source",
+          "file": "gaffa-debug/source.json",
+          "size": 173
+        },
+        {
+          "name": "gaffa-find/source",
+          "file": "gaffa-find/source.json",
+          "size": 172
+        },
+        {
+          "name": "gaffa-support/source",
+          "file": "gaffa-support/source.json",
+          "size": 175
         },
         {
           "name": "pricewin-travel-search",
@@ -9676,6 +9906,11 @@
           "size": 810
         },
         {
+          "name": "mintlify-mcp-confirm-writes",
+          "file": "mintlify-mcp-confirm-writes.json",
+          "size": 1602
+        },
+        {
           "name": "read-only-mode",
           "file": "read-only-mode.json",
           "size": 420
@@ -9887,15 +10122,15 @@
     },
     "mcps": {
       "categories": 13,
-      "templates": 108
+      "templates": 124
     },
     "skills": {
       "categories": 32,
-      "templates": 900
+      "templates": 930
     },
     "settings": {
       "categories": 14,
-      "templates": 79
+      "templates": 80
     }
   }
 }
