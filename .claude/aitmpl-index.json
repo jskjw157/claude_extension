@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T04:23:04.936089",
+  "updated_at": "2026-11-15T04:44:56.328279",
   "source": "https://github.com/davila7/claude-code-templates",
   "method": "git-clone",
   "categories": {
@@ -431,7 +431,7 @@
         {
           "name": "database-architect",
           "file": "database-architect.md",
-          "size": 29009
+          "size": 13198
         },
         {
           "name": "database-optimization",
@@ -467,6 +467,11 @@
           "name": "postgres-pro",
           "file": "postgres-pro.md",
           "size": 9383
+        },
+        {
+          "name": "schema-migration-specialist",
+          "file": "schema-migration-specialist.md",
+          "size": 22555
         },
         {
           "name": "supabase-schema-architect",
@@ -4083,7 +4088,7 @@
         {
           "name": "debug-window",
           "file": "debug-window.json",
-          "size": 827
+          "size": 909
         },
         {
           "name": "edit-audit-log",
@@ -4480,6 +4485,11 @@
           "size": 421
         },
         {
+          "name": "deja-vu",
+          "file": "deja-vu.json",
+          "size": 503
+        },
+        {
           "name": "devplan-mcp",
           "file": "devplan-mcp.json",
           "size": 118
@@ -4856,6 +4866,11 @@
           "name": "reasonbook",
           "file": "reasonbook.json",
           "size": 390
+        },
+        {
+          "name": "smstunnel",
+          "file": "smstunnel.json",
+          "size": 719
         }
       ],
       "research": [
@@ -4957,6 +4972,11 @@
           "name": "sicex",
           "file": "sicex.json",
           "size": 763
+        },
+        {
+          "name": "wealthville",
+          "file": "wealthville.json",
+          "size": 928
         }
       ]
     },
@@ -6294,6 +6314,11 @@
           "size": 3821
         },
         {
+          "name": "readonly-sql-guard",
+          "file": "readonly-sql-guard/SKILL.md",
+          "size": 4743
+        },
+        {
           "name": "sql-pro",
           "file": "sql-pro/SKILL.md",
           "size": 7780
@@ -7255,7 +7280,7 @@
         {
           "name": "senior-frontend",
           "file": "senior-frontend/SKILL.md",
-          "size": 4480
+          "size": 9461
         },
         {
           "name": "senior-fullstack",
@@ -7361,6 +7386,11 @@
           "name": "tdd-workflow",
           "file": "tdd-workflow/SKILL.md",
           "size": 2813
+        },
+        {
+          "name": "technical-debt-auditor",
+          "file": "technical-debt-auditor/SKILL.md",
+          "size": 11943
         },
         {
           "name": "telegram-bot-builder",
@@ -8626,7 +8656,7 @@
         {
           "name": "literature-review",
           "file": "literature-review/SKILL.md",
-          "size": 21397
+          "size": 22382
         },
         {
           "name": "market-research-reports",
@@ -8856,7 +8886,7 @@
         {
           "name": "scanpy",
           "file": "scanpy/SKILL.md",
-          "size": 11109
+          "size": 11117
         },
         {
           "name": "scholar-evaluation",
@@ -9434,6 +9464,11 @@
           "name": "search",
           "file": "search/SKILL.md",
           "size": 1355
+        },
+        {
+          "name": "wealthville-pool-scoring",
+          "file": "wealthville-pool-scoring/SKILL.md",
+          "size": 5800
         }
       ],
       "web-development": [
@@ -9747,6 +9782,11 @@
           "size": 350
         },
         {
+          "name": "code-mode",
+          "file": "code-mode.json",
+          "size": 714
+        },
+        {
           "name": "development-utils",
           "file": "development-utils.json",
           "size": 380
@@ -9852,6 +9892,26 @@
       ],
       "model": [
         {
+          "name": "fable-5-2-advisor",
+          "file": "fable-5-2-advisor.json",
+          "size": 654
+        },
+        {
+          "name": "haiku-5-5-advisor",
+          "file": "haiku-5-5-advisor.json",
+          "size": 638
+        },
+        {
+          "name": "opus-5-5-advisor",
+          "file": "opus-5-5-advisor.json",
+          "size": 565
+        },
+        {
+          "name": "sonnet-5-5-advisor",
+          "file": "sonnet-5-5-advisor.json",
+          "size": 672
+        },
+        {
           "name": "sonnet-opus-advisor-haiku-subagents",
           "file": "sonnet-opus-advisor-haiku-subagents.json",
           "size": 633
@@ -9859,12 +9919,17 @@
         {
           "name": "use-haiku",
           "file": "use-haiku.json",
-          "size": 136
+          "size": 375
+        },
+        {
+          "name": "use-opus",
+          "file": "use-opus.json",
+          "size": 367
         },
         {
           "name": "use-sonnet",
           "file": "use-sonnet.json",
-          "size": 108
+          "size": 368
         }
       ],
       "partnerships": [
@@ -10110,7 +10175,7 @@
   "summary": {
     "agents": {
       "categories": 28,
-      "templates": 422
+      "templates": 423
     },
     "commands": {
       "categories": 25,
@@ -10122,15 +10187,15 @@
     },
     "mcps": {
       "categories": 13,
-      "templates": 124
+      "templates": 127
     },
     "skills": {
       "categories": 32,
-      "templates": 930
+      "templates": 933
     },
     "settings": {
       "categories": 14,
-      "templates": 80
+      "templates": 86
     }
   }
 }
