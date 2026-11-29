@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-22T00:18:00.109716",
+  "updated_at": "2026-11-29T00:18:08.999684",
   "source": "https://github.com/davila7/claude-code-templates",
   "method": "git-clone",
   "categories": {
@@ -621,6 +621,11 @@
           "name": "mobile-developer",
           "file": "mobile-developer.md",
           "size": 13707
+        },
+        {
+          "name": "release-manager",
+          "file": "release-manager.md",
+          "size": 5937
         },
         {
           "name": "sdd-spec-writer",
@@ -4304,6 +4309,11 @@
           "size": 789
         },
         {
+          "name": "skill-shell-guard",
+          "file": "skill-shell-guard.json",
+          "size": 4320
+        },
+        {
           "name": "subagent-read-only-guard",
           "file": "subagent-read-only-guard.json",
           "size": 1647
@@ -4457,12 +4467,17 @@
         {
           "name": "aitmpl",
           "file": "aitmpl.json",
-          "size": 515
+          "size": 2214
         },
         {
           "name": "android-mcp",
           "file": "android-mcp.json",
           "size": 277
+        },
+        {
+          "name": "archlang",
+          "file": "archlang.json",
+          "size": 615
         },
         {
           "name": "azure-kubernetes-service",
@@ -4523,6 +4538,11 @@
           "name": "empiriolabs",
           "file": "empiriolabs.json",
           "size": 413
+        },
+        {
+          "name": "engineering-corpus-mcp",
+          "file": "engineering-corpus-mcp.json",
+          "size": 363
         },
         {
           "name": "figma-dev-mode",
@@ -4610,6 +4630,11 @@
           "size": 227
         },
         {
+          "name": "mailgate",
+          "file": "mailgate.json",
+          "size": 702
+        },
+        {
           "name": "markitdown",
           "file": "markitdown.json",
           "size": 279
@@ -4665,6 +4690,11 @@
           "size": 446
         },
         {
+          "name": "npmscan",
+          "file": "npmscan.json",
+          "size": 658
+        },
+        {
           "name": "orcareplay",
           "file": "orcareplay.json",
           "size": 432
@@ -4705,6 +4735,11 @@
           "size": 474
         },
         {
+          "name": "straitly",
+          "file": "straitly.json",
+          "size": 715
+        },
+        {
           "name": "stripe",
           "file": "stripe.json",
           "size": 633
@@ -4728,6 +4763,11 @@
           "name": "terraform",
           "file": "terraform.json",
           "size": 452
+        },
+        {
+          "name": "testingbot",
+          "file": "testingbot.json",
+          "size": 467
         },
         {
           "name": "testsprite",
@@ -4784,6 +4824,16 @@
           "size": 372
         },
         {
+          "name": "kling-ai-china-plugin",
+          "file": "kling-ai-china-plugin.json",
+          "size": 512
+        },
+        {
+          "name": "kling-ai-global-plugin",
+          "file": "kling-ai-global-plugin.json",
+          "size": 509
+        },
+        {
           "name": "levea",
           "file": "levea.json",
           "size": 632
@@ -4817,6 +4867,11 @@
           "name": "stalkchain-data",
           "file": "stalkchain-data.json",
           "size": 356
+        },
+        {
+          "name": "worktable-mcp",
+          "file": "worktable-mcp.json",
+          "size": 410
         }
       ],
       "marketing": [
@@ -4886,6 +4941,11 @@
           "size": 556
         },
         {
+          "name": "roamseo",
+          "file": "roamseo.json",
+          "size": 567
+        },
+        {
           "name": "seo-aeo-geo",
           "file": "seo-aeo-geo.json",
           "size": 518
@@ -4928,6 +4988,11 @@
           "size": 250
         },
         {
+          "name": "pathista",
+          "file": "pathista.json",
+          "size": 574
+        },
+        {
           "name": "reasonbook",
           "file": "reasonbook.json",
           "size": 390
@@ -4936,6 +5001,16 @@
           "name": "smstunnel",
           "file": "smstunnel.json",
           "size": 719
+        },
+        {
+          "name": "tote",
+          "file": "tote.json",
+          "size": 598
+        },
+        {
+          "name": "zambo",
+          "file": "zambo.json",
+          "size": 481
         }
       ],
       "research": [
@@ -4943,6 +5018,11 @@
           "name": "arxiv-mcp-server",
           "file": "arxiv-mcp-server.json",
           "size": 307
+        },
+        {
+          "name": "chatacademia",
+          "file": "chatacademia.json",
+          "size": 482
         }
       ],
       "travel": [
@@ -5034,6 +5114,11 @@
           "name": "looot",
           "file": "looot.json",
           "size": 340
+        },
+        {
+          "name": "lurkapi",
+          "file": "lurkapi.json",
+          "size": 508
         },
         {
           "name": "pricewin",
@@ -5704,6 +5789,11 @@
           "size": 1893
         },
         {
+          "name": "rag-milvus",
+          "file": "rag-milvus/SKILL.md",
+          "size": 11401
+        },
+        {
           "name": "rag-pinecone",
           "file": "rag-pinecone/SKILL.md",
           "size": 7858
@@ -5916,6 +6006,11 @@
           "name": "micro-saas-launcher",
           "file": "micro-saas-launcher/SKILL.md",
           "size": 5309
+        },
+        {
+          "name": "nimply/source",
+          "file": "nimply/source.json",
+          "size": 208
         },
         {
           "name": "onboarding-cro",
@@ -6195,6 +6290,11 @@
           "name": "figma-implement-design",
           "file": "figma-implement-design/SKILL.md",
           "size": 11540
+        },
+        {
+          "name": "figmamcp",
+          "file": "figmamcp/SKILL.md",
+          "size": 2022
         },
         {
           "name": "frontend-design",
@@ -7230,6 +7330,11 @@
           "size": 1471
         },
         {
+          "name": "platform-oauth-linked-billing",
+          "file": "platform-oauth-linked-billing/SKILL.md",
+          "size": 11062
+        },
+        {
           "name": "playwright",
           "file": "playwright/SKILL.md",
           "size": 3798
@@ -7453,6 +7558,11 @@
           "name": "senior-security",
           "file": "senior-security/SKILL.md",
           "size": 4530
+        },
+        {
+          "name": "seniormode/source",
+          "file": "seniormode/source.json",
+          "size": 186
         },
         {
           "name": "seo",
@@ -9328,6 +9438,11 @@
           "size": 13213
         },
         {
+          "name": "npm-supply-chain-check",
+          "file": "npm-supply-chain-check/SKILL.md",
+          "size": 10287
+        },
+        {
           "name": "pentest-checklist",
           "file": "pentest-checklist/SKILL.md",
           "size": 10219
@@ -9500,6 +9615,38 @@
           "size": 4008
         }
       ],
+      "soft-eng-skills": [
+        {
+          "name": "ai-driven-prd/source",
+          "file": "ai-driven-prd/source.json",
+          "size": 193
+        },
+        {
+          "name": "declarative-design/source",
+          "file": "declarative-design/source.json",
+          "size": 198
+        },
+        {
+          "name": "execute-plan/source",
+          "file": "execute-plan/source.json",
+          "size": 192
+        },
+        {
+          "name": "generate-dev-plan/source",
+          "file": "generate-dev-plan/source.json",
+          "size": 197
+        },
+        {
+          "name": "init-claude-project/source",
+          "file": "init-claude-project/source.json",
+          "size": 199
+        },
+        {
+          "name": "using-agent-skills/source",
+          "file": "using-agent-skills/source.json",
+          "size": 417
+        }
+      ],
       "sports": [
         {
           "name": "footballbin-predictions",
@@ -9651,6 +9798,11 @@
           "name": "search",
           "file": "search/SKILL.md",
           "size": 1355
+        },
+        {
+          "name": "socialcrawl/source",
+          "file": "socialcrawl/source.json",
+          "size": 163
         },
         {
           "name": "wealthville-pool-scoring",
@@ -9969,9 +10121,19 @@
           "size": 350
         },
         {
+          "name": "claude-lean-slim",
+          "file": "claude-lean-slim.json",
+          "size": 705
+        },
+        {
           "name": "code-mode",
           "file": "code-mode.json",
           "size": 714
+        },
+        {
+          "name": "dependency-cooldown",
+          "file": "dependency-cooldown.json",
+          "size": 1203
         },
         {
           "name": "development-utils",
@@ -10362,7 +10524,7 @@
   "summary": {
     "agents": {
       "categories": 28,
-      "templates": 423
+      "templates": 424
     },
     "commands": {
       "categories": 25,
@@ -10370,19 +10532,19 @@
     },
     "hooks": {
       "categories": 13,
-      "templates": 65
+      "templates": 66
     },
     "mcps": {
       "categories": 14,
-      "templates": 143
+      "templates": 158
     },
     "skills": {
-      "categories": 32,
-      "templates": 953
+      "categories": 33,
+      "templates": 966
     },
     "settings": {
       "categories": 14,
-      "templates": 86
+      "templates": 88
     }
   }
 }
