@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-29T00:18:08.999684",
+  "updated_at": "2026-12-06T00:17:27.397813",
   "source": "https://github.com/davila7/claude-code-templates",
   "method": "git-clone",
   "categories": {
@@ -4333,6 +4333,13 @@
       ]
     },
     "mcps": {
+      "agriculture": [
+        {
+          "name": "agro-gps",
+          "file": "agro-gps.json",
+          "size": 558
+        }
+      ],
       "audio": [
         {
           "name": "elevenlabs",
@@ -4378,6 +4385,11 @@
         }
       ],
       "database": [
+        {
+          "name": "bytebase",
+          "file": "bytebase.json",
+          "size": 498
+        },
         {
           "name": "dbhub",
           "file": "dbhub.json",
@@ -4467,7 +4479,7 @@
         {
           "name": "aitmpl",
           "file": "aitmpl.json",
-          "size": 2214
+          "size": 2807
         },
         {
           "name": "android-mcp",
@@ -4495,6 +4507,11 @@
           "size": 521
         },
         {
+          "name": "chile-kit-mcp",
+          "file": "chile-kit-mcp.json",
+          "size": 3554
+        },
+        {
           "name": "chrome-devtools",
           "file": "chrome-devtools.json",
           "size": 305
@@ -4518,6 +4535,11 @@
           "name": "deja-vu",
           "file": "deja-vu.json",
           "size": 503
+        },
+        {
+          "name": "design-os-studio",
+          "file": "design-os-studio.json",
+          "size": 915
         },
         {
           "name": "devplan-mcp",
@@ -4570,6 +4592,11 @@
           "size": 427
         },
         {
+          "name": "givagent",
+          "file": "givagent.json",
+          "size": 511
+        },
+        {
           "name": "grafana",
           "file": "grafana.json",
           "size": 511
@@ -4613,6 +4640,11 @@
           "name": "just-mcp",
           "file": "just-mcp.json",
           "size": 304
+        },
+        {
+          "name": "keepplain",
+          "file": "keepplain.json",
+          "size": 858
         },
         {
           "name": "launchdarkly",
@@ -4693,6 +4725,11 @@
           "name": "npmscan",
           "file": "npmscan.json",
           "size": 658
+        },
+        {
+          "name": "oh-my-android",
+          "file": "oh-my-android.json",
+          "size": 458
         },
         {
           "name": "orcareplay",
@@ -4797,7 +4834,19 @@
           "size": 329
         }
       ],
+      "geospatial": [
+        {
+          "name": "catastro-gps",
+          "file": "catastro-gps.json",
+          "size": 608
+        }
+      ],
       "integration": [
+        {
+          "name": "agentik",
+          "file": "agentik.json",
+          "size": 574
+        },
         {
           "name": "alpaca-trading",
           "file": "alpaca-trading.json",
@@ -4812,6 +4861,11 @@
           "name": "alphayou",
           "file": "alphayou.json",
           "size": 397
+        },
+        {
+          "name": "feraterra",
+          "file": "feraterra.json",
+          "size": 512
         },
         {
           "name": "footballbin-predictions",
@@ -4859,6 +4913,11 @@
           "size": 329
         },
         {
+          "name": "openany",
+          "file": "openany.json",
+          "size": 533
+        },
+        {
           "name": "scalekit",
           "file": "scalekit.json",
           "size": 424
@@ -4886,6 +4945,11 @@
           "size": 481
         },
         {
+          "name": "bull-estate",
+          "file": "bull-estate.json",
+          "size": 12651
+        },
+        {
           "name": "curviate",
           "file": "curviate.json",
           "size": 460
@@ -4901,6 +4965,11 @@
           "size": 388
         },
         {
+          "name": "gizmoanalytics-mcp",
+          "file": "gizmoanalytics-mcp.json",
+          "size": 431
+        },
+        {
           "name": "google-ads-mcp-server",
           "file": "google-ads-mcp-server.json",
           "size": 329
@@ -4914,6 +4983,11 @@
           "name": "heyreagent",
           "file": "heyreagent.json",
           "size": 408
+        },
+        {
+          "name": "improvado",
+          "file": "improvado.json",
+          "size": 557
         },
         {
           "name": "lemlist",
@@ -4941,9 +5015,19 @@
           "size": 556
         },
         {
+          "name": "ravenpost",
+          "file": "ravenpost.json",
+          "size": 662
+        },
+        {
           "name": "roamseo",
           "file": "roamseo.json",
           "size": 567
+        },
+        {
+          "name": "saascity",
+          "file": "saascity.json",
+          "size": 2438
         },
         {
           "name": "seo-aeo-geo",
@@ -4954,6 +5038,16 @@
           "name": "seo-mcp-crakseo",
           "file": "seo-mcp-crakseo.json",
           "size": 582
+        },
+        {
+          "name": "socialseal",
+          "file": "socialseal.json",
+          "size": 499
+        },
+        {
+          "name": "viewlify",
+          "file": "viewlify.json",
+          "size": 716
         }
       ],
       "productivity": [
@@ -4961,6 +5055,11 @@
           "name": "anon-li",
           "file": "anon-li.json",
           "size": 404
+        },
+        {
+          "name": "callforme",
+          "file": "callforme.json",
+          "size": 774
         },
         {
           "name": "google-workspace",
@@ -5003,9 +5102,19 @@
           "size": 719
         },
         {
+          "name": "taskade",
+          "file": "taskade.json",
+          "size": 467
+        },
+        {
           "name": "tote",
           "file": "tote.json",
           "size": 598
+        },
+        {
+          "name": "workel",
+          "file": "workel.json",
+          "size": 668
         },
         {
           "name": "zambo",
@@ -5023,6 +5132,16 @@
           "name": "chatacademia",
           "file": "chatacademia.json",
           "size": 482
+        },
+        {
+          "name": "dchub",
+          "file": "dchub.json",
+          "size": 587
+        },
+        {
+          "name": "worldmonitor",
+          "file": "worldmonitor.json",
+          "size": 31249
         }
       ],
       "travel": [
@@ -5030,6 +5149,11 @@
           "name": "cheapcarent-mcp",
           "file": "cheapcarent-mcp.json",
           "size": 356
+        },
+        {
+          "name": "govisit-tools",
+          "file": "govisit-tools.json",
+          "size": 566
         }
       ],
       "web": [
@@ -5089,6 +5213,11 @@
           "name": "datalikers",
           "file": "datalikers.json",
           "size": 621
+        },
+        {
+          "name": "dataxapi",
+          "file": "dataxapi.json",
+          "size": 895
         },
         {
           "name": "dimhour",
@@ -6093,6 +6222,11 @@
           "size": 5620
         },
         {
+          "name": "sequenzy-email-marketing/source",
+          "file": "sequenzy-email-marketing/source.json",
+          "size": 230
+        },
+        {
           "name": "signup-flow-cro",
           "file": "signup-flow-cro/SKILL.md",
           "size": 9759
@@ -6148,6 +6282,11 @@
           "name": "interview-prep-generator",
           "file": "interview-prep-generator/SKILL.md",
           "size": 12192
+        },
+        {
+          "name": "job-application-assistant/source",
+          "file": "job-application-assistant/source.json",
+          "size": 190
         },
         {
           "name": "job-description-analyzer",
@@ -7377,7 +7516,7 @@
         {
           "name": "prisma-expert",
           "file": "prisma-expert/SKILL.md",
-          "size": 10249
+          "size": 11361
         },
         {
           "name": "production-code-audit",
@@ -7598,6 +7737,26 @@
           "name": "skill-installer",
           "file": "skill-installer/SKILL.md",
           "size": 2815
+        },
+        {
+          "name": "smart-glasses/source",
+          "file": "smart-glasses/source.json",
+          "size": 329
+        },
+        {
+          "name": "smart-glasses-live-captions/source",
+          "file": "smart-glasses-live-captions/source.json",
+          "size": 198
+        },
+        {
+          "name": "smart-glasses-rokid/source",
+          "file": "smart-glasses-rokid/source.json",
+          "size": 190
+        },
+        {
+          "name": "smart-glasses-vuzix/source",
+          "file": "smart-glasses-vuzix/source.json",
+          "size": 190
         },
         {
           "name": "software-architecture",
@@ -8147,6 +8306,11 @@
       ],
       "marketing": [
         {
+          "name": "ai-search-check/source",
+          "file": "ai-search-check/source.json",
+          "size": 182
+        },
+        {
           "name": "x-twitter-scraper",
           "file": "x-twitter-scraper/SKILL.md",
           "size": 7212
@@ -8335,6 +8499,11 @@
           "name": "doc-coauthoring",
           "file": "doc-coauthoring/SKILL.md",
           "size": 15815
+        },
+        {
+          "name": "dream-queue",
+          "file": "dream-queue/SKILL.md",
+          "size": 8441
         },
         {
           "name": "executing-plans",
@@ -8567,6 +8736,11 @@
           "size": 31034
         },
         {
+          "name": "strategy-critique/source",
+          "file": "strategy-critique/source.json",
+          "size": 212
+        },
+        {
           "name": "think-tank",
           "file": "think-tank/SKILL.md",
           "size": 12030
@@ -8657,6 +8831,28 @@
           "name": "templates",
           "file": "templates/SKILL.md",
           "size": 4070
+        }
+      ],
+      "sap": [
+        {
+          "name": "abap-750-compatible/source",
+          "file": "abap-750-compatible/source.json",
+          "size": 213
+        },
+        {
+          "name": "s4hana-atc-remediation/source",
+          "file": "s4hana-atc-remediation/source.json",
+          "size": 216
+        },
+        {
+          "name": "sap-spec-driven-development/source",
+          "file": "sap-spec-driven-development/source.json",
+          "size": 221
+        },
+        {
+          "name": "sap-transport-risk-checklist/source",
+          "file": "sap-transport-risk-checklist/source.json",
+          "size": 222
         }
       ],
       "scientific": [
@@ -9453,6 +9649,11 @@
           "size": 9417
         },
         {
+          "name": "post-quantum-cryptography-check",
+          "file": "post-quantum-cryptography-check/SKILL.md",
+          "size": 8128
+        },
+        {
           "name": "privilege-escalation-methods",
           "file": "privilege-escalation-methods/SKILL.md",
           "size": 8115
@@ -9536,6 +9737,11 @@
           "name": "supply-chain-guard",
           "file": "supply-chain-guard/SKILL.md",
           "size": 6743
+        },
+        {
+          "name": "system-prompt-defense-audit",
+          "file": "system-prompt-defense-audit/SKILL.md",
+          "size": 8189
         },
         {
           "name": "threat-modeling-expert",
@@ -9654,6 +9860,133 @@
           "size": 2537
         }
       ],
+      "travel": [
+        {
+          "name": "govisit-get-blog-post/source",
+          "file": "govisit-get-blog-post/source.json",
+          "size": 229
+        },
+        {
+          "name": "govisit-get-category-overview/source",
+          "file": "govisit-get-category-overview/source.json",
+          "size": 237
+        },
+        {
+          "name": "govisit-get-category-section/source",
+          "file": "govisit-get-category-section/source.json",
+          "size": 236
+        },
+        {
+          "name": "govisit-get-collection-overview/source",
+          "file": "govisit-get-collection-overview/source.json",
+          "size": 239
+        },
+        {
+          "name": "govisit-get-collection-section/source",
+          "file": "govisit-get-collection-section/source.json",
+          "size": 238
+        },
+        {
+          "name": "govisit-get-destination-overview/source",
+          "file": "govisit-get-destination-overview/source.json",
+          "size": 240
+        },
+        {
+          "name": "govisit-get-destination-section/source",
+          "file": "govisit-get-destination-section/source.json",
+          "size": 239
+        },
+        {
+          "name": "govisit-get-documentation-page/source",
+          "file": "govisit-get-documentation-page/source.json",
+          "size": 238
+        },
+        {
+          "name": "govisit-get-page-faq/source",
+          "file": "govisit-get-page-faq/source.json",
+          "size": 228
+        },
+        {
+          "name": "govisit-get-place-overview/source",
+          "file": "govisit-get-place-overview/source.json",
+          "size": 234
+        },
+        {
+          "name": "govisit-get-place-section/source",
+          "file": "govisit-get-place-section/source.json",
+          "size": 233
+        },
+        {
+          "name": "govisit-get-place-visit-facts/source",
+          "file": "govisit-get-place-visit-facts/source.json",
+          "size": 237
+        },
+        {
+          "name": "govisit-get-statistics/source",
+          "file": "govisit-get-statistics/source.json",
+          "size": 230
+        },
+        {
+          "name": "govisit-list-category-places/source",
+          "file": "govisit-list-category-places/source.json",
+          "size": 236
+        },
+        {
+          "name": "govisit-list-collection-places/source",
+          "file": "govisit-list-collection-places/source.json",
+          "size": 238
+        },
+        {
+          "name": "govisit-list-destination-activities/source",
+          "file": "govisit-list-destination-activities/source.json",
+          "size": 243
+        },
+        {
+          "name": "govisit-list-destination-categories/source",
+          "file": "govisit-list-destination-categories/source.json",
+          "size": 243
+        },
+        {
+          "name": "govisit-list-destination-highlights/source",
+          "file": "govisit-list-destination-highlights/source.json",
+          "size": 243
+        },
+        {
+          "name": "govisit-list-destination-places/source",
+          "file": "govisit-list-destination-places/source.json",
+          "size": 239
+        },
+        {
+          "name": "govisit-list-related-places/source",
+          "file": "govisit-list-related-places/source.json",
+          "size": 235
+        },
+        {
+          "name": "govisit-search-availability/source",
+          "file": "govisit-search-availability/source.json",
+          "size": 235
+        },
+        {
+          "name": "govisit-search-blog-posts/source",
+          "file": "govisit-search-blog-posts/source.json",
+          "size": 233
+        },
+        {
+          "name": "govisit-search-destinations/source",
+          "file": "govisit-search-destinations/source.json",
+          "size": 235
+        },
+        {
+          "name": "govisit-search-documentation/source",
+          "file": "govisit-search-documentation/source.json",
+          "size": 236
+        },
+        {
+          "name": "govisit-search-places/source",
+          "file": "govisit-search-places/source.json",
+          "size": 229
+        }
+      ],
       "utilities": [
         {
           "name": "browser-automation",
@@ -9755,6 +10088,11 @@
           "size": 10352
         },
         {
+          "name": "cambio-uruguay/source",
+          "file": "cambio-uruguay/source.json",
+          "size": 181
+        },
+        {
           "name": "data-feeds",
           "file": "data-feeds/SKILL.md",
           "size": 6606
@@ -9763,6 +10101,11 @@
           "name": "design-mirror",
           "file": "design-mirror/SKILL.md",
           "size": 8278
+        },
+        {
+          "name": "firecrawl/source",
+          "file": "firecrawl/source.json",
+          "size": 169
         },
         {
           "name": "gaffa-authoring/source",
@@ -9865,6 +10208,11 @@
           "name": "hono",
           "file": "hono/SKILL.md",
           "size": 10457
+        },
+        {
+          "name": "keenable-search",
+          "file": "keenable-search/SKILL.md",
+          "size": 4182
         },
         {
           "name": "nextjs-app-router-patterns",
@@ -10141,6 +10489,11 @@
           "size": 380
         },
         {
+          "name": "force-terminal-images",
+          "file": "force-terminal-images.json",
+          "size": 555
+        },
+        {
           "name": "friday-deploy-warning",
           "file": "friday-deploy-warning.json",
           "size": 345
@@ -10347,6 +10700,11 @@
           "size": 1216
         },
         {
+          "name": "ccx-handoff-statusline",
+          "file": "ccx-handoff-statusline.json",
+          "size": 782
+        },
+        {
           "name": "cloudflare-pages-deployment-monitor",
           "file": "cloudflare-pages-deployment-monitor.json",
           "size": 2844
@@ -10535,16 +10893,16 @@
       "templates": 66
     },
     "mcps": {
-      "categories": 14,
-      "templates": 158
+      "categories": 16,
+      "templates": 183
     },
     "skills": {
-      "categories": 33,
-      "templates": 966
+      "categories": 35,
+      "templates": 1009
     },
     "settings": {
       "categories": 14,
-      "templates": 88
+      "templates": 90
     }
   }
 }
