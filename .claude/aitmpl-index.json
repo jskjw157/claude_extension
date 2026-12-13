@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T00:17:27.397813",
+  "updated_at": "2026-12-13T11:37:19.593693",
   "source": "https://github.com/davila7/claude-code-templates",
   "method": "git-clone",
   "categories": {
@@ -4742,6 +4742,11 @@
           "size": 485
         },
         {
+          "name": "proofscene",
+          "file": "proofscene.json",
+          "size": 1613
+        },
+        {
           "name": "pulumi",
           "file": "pulumi.json",
           "size": 386
@@ -4750,6 +4755,11 @@
           "name": "railway",
           "file": "railway.json",
           "size": 324
+        },
+        {
+          "name": "repoforai",
+          "file": "repoforai.json",
+          "size": 2246
         },
         {
           "name": "sentry-local",
@@ -4765,6 +4775,11 @@
           "name": "serena",
           "file": "serena.json",
           "size": 286
+        },
+        {
+          "name": "shipvet",
+          "file": "shipvet.json",
+          "size": 3057
         },
         {
           "name": "solidping",
@@ -4890,7 +4905,7 @@
         {
           "name": "levea",
           "file": "levea.json",
-          "size": 632
+          "size": 691
         },
         {
           "name": "livetennisapi",
@@ -4955,9 +4970,19 @@
           "size": 460
         },
         {
+          "name": "databuddy",
+          "file": "databuddy.json",
+          "size": 591
+        },
+        {
           "name": "datacircle",
           "file": "datacircle.json",
           "size": 283
+        },
+        {
+          "name": "ecommerce-toolkit-mcp",
+          "file": "ecommerce-toolkit-mcp.json",
+          "size": 2455
         },
         {
           "name": "facebook-ads-mcp-server",
@@ -4968,6 +4993,11 @@
           "name": "gizmoanalytics-mcp",
           "file": "gizmoanalytics-mcp.json",
           "size": 431
+        },
+        {
+          "name": "gmv-mcp",
+          "file": "gmv-mcp.json",
+          "size": 1751
         },
         {
           "name": "google-ads-mcp-server",
@@ -5060,6 +5090,11 @@
           "name": "callforme",
           "file": "callforme.json",
           "size": 774
+        },
+        {
+          "name": "devplan-com",
+          "file": "devplan-com.json",
+          "size": 657
         },
         {
           "name": "google-workspace",
@@ -5228,6 +5263,11 @@
           "name": "explorium",
           "file": "explorium.json",
           "size": 750
+        },
+        {
+          "name": "feedmcp",
+          "file": "feedmcp.json",
+          "size": 803
         },
         {
           "name": "hikerapi",
@@ -6884,6 +6924,11 @@
           "size": 202
         },
         {
+          "name": "ccc/source",
+          "file": "ccc/source.json",
+          "size": 176
+        },
+        {
           "name": "changelog-generator",
           "file": "changelog-generator/SKILL.md",
           "size": 3096
@@ -6932,6 +6977,11 @@
           "name": "cloudflare-deploy",
           "file": "cloudflare-deploy/SKILL.md",
           "size": 7392
+        },
+        {
+          "name": "cma-orphaned-resources",
+          "file": "cma-orphaned-resources/SKILL.md",
+          "size": 9069
         },
         {
           "name": "cocoindex",
@@ -7367,6 +7417,11 @@
           "name": "mermaid-diagram-specialist",
           "file": "mermaid-diagram-specialist/SKILL.md",
           "size": 15297
+        },
+        {
+          "name": "metavr-cli/source",
+          "file": "metavr-cli/source.json",
+          "size": 175
         },
         {
           "name": "microservices-patterns",
@@ -7877,6 +7932,11 @@
           "name": "verification-before-completion",
           "file": "verification-before-completion/SKILL.md",
           "size": 4201
+        },
+        {
+          "name": "verifier-avant-affirmer/source",
+          "file": "verifier-avant-affirmer/source.json",
+          "size": 210
         },
         {
           "name": "web-artifacts-builder",
@@ -8441,6 +8501,11 @@
           "size": 3167
         },
         {
+          "name": "cocomem/source",
+          "file": "cocomem/source.json",
+          "size": 173
+        },
+        {
           "name": "code-review-excellence",
           "file": "code-review-excellence/SKILL.md",
           "size": 1415
@@ -8519,6 +8584,11 @@
           "name": "five-whys",
           "file": "five-whys/SKILL.md",
           "size": 3583
+        },
+        {
+          "name": "fontego/source",
+          "file": "fontego/source.json",
+          "size": 211
         },
         {
           "name": "forget/source",
@@ -8639,6 +8709,11 @@
           "name": "planning-with-files",
           "file": "planning-with-files/SKILL.md",
           "size": 6641
+        },
+        {
+          "name": "podcast-to-notion/source",
+          "file": "podcast-to-notion/source.json",
+          "size": 266
         },
         {
           "name": "pre-mortem",
@@ -10894,11 +10969,11 @@
     },
     "mcps": {
       "categories": 16,
-      "templates": 183
+      "templates": 191
     },
     "skills": {
       "categories": 35,
-      "templates": 1009
+      "templates": 1016
     },
     "settings": {
       "categories": 14,
