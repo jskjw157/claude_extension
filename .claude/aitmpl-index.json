@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-20T03:37:31.024052",
+  "updated_at": "2026-12-27T04:15:10.542104",
   "source": "https://github.com/davila7/claude-code-templates",
   "method": "git-clone",
   "categories": {
@@ -4472,6 +4472,11 @@
           "size": 257
         },
         {
+          "name": "agentdrives",
+          "file": "agentdrives.json",
+          "size": 441
+        },
+        {
           "name": "agentplat-docs",
           "file": "agentplat-docs.json",
           "size": 303
@@ -5978,6 +5983,11 @@
           "size": 7644
         },
         {
+          "name": "prompt-master/source",
+          "file": "prompt-master/source.json",
+          "size": 199
+        },
+        {
           "name": "pydantic-ai",
           "file": "pydantic-ai/SKILL.md",
           "size": 11838
@@ -6145,6 +6155,11 @@
           "name": "google-analytics",
           "file": "google-analytics/SKILL.md",
           "size": 4745
+        },
+        {
+          "name": "gtm-setup/source",
+          "file": "gtm-setup/source.json",
+          "size": 187
         }
       ],
       "business-marketing": [
@@ -8208,6 +8223,11 @@
           "size": 7029
         },
         {
+          "name": "pdf2word-cn/source",
+          "file": "pdf2word-cn/source.json",
+          "size": 173
+        },
+        {
           "name": "pptx",
           "file": "pptx/SKILL.md",
           "size": 9182
@@ -8731,6 +8751,11 @@
           "name": "executing-plans",
           "file": "executing-plans/SKILL.md",
           "size": 2171
+        },
+        {
+          "name": "family-tree-builder",
+          "file": "family-tree-builder/SKILL.md",
+          "size": 7919
         },
         {
           "name": "file-organizer",
@@ -10293,6 +10318,11 @@
           "size": 176
         },
         {
+          "name": "magic-hour-media/source",
+          "file": "magic-hour-media/source.json",
+          "size": 174
+        },
+        {
           "name": "manim",
           "file": "manim/SKILL.md",
           "size": 4755
@@ -10368,6 +10398,11 @@
           "name": "gaffa-support/source",
           "file": "gaffa-support/source.json",
           "size": 175
+        },
+        {
+          "name": "polymarket/source",
+          "file": "polymarket/source.json",
+          "size": 178
         },
         {
           "name": "pricewin-travel-search",
@@ -11151,11 +11186,11 @@
     },
     "mcps": {
       "categories": 16,
-      "templates": 200
+      "templates": 201
     },
     "skills": {
       "categories": 36,
-      "templates": 1042
+      "templates": 1048
     },
     "settings": {
       "categories": 14,
